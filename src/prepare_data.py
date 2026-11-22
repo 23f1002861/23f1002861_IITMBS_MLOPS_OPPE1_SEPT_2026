@@ -45,7 +45,10 @@ def main():
     split_index = int(len(unique_times) * 0.8)
     cutoff = unique_times[split_index]
 
-    train = iter2[iter2["timestamp"] < cutoff].copy()
+    # Purge the 10-minute target horizon before the test cutoff
+    purge_start = cutoff - pd.Timedelta(minutes=10)
+
+    train = iter2[iter2["timestamp"] < purge_start].copy()
     test = iter2[iter2["timestamp"] >= cutoff].copy()
 
     train.to_csv(OUT / "train.csv", index=False)
