@@ -21,3 +21,8 @@ MLOPS_SEP_2026_OPPE1/
 github-ci-key.json
 models/
 feature_store/feature_repo/feature_repo/data/*.db
+
+# MLflow authentication files
+basic_auth.db
+mlflow_auth.db
+mlflow_auth.db.backup
