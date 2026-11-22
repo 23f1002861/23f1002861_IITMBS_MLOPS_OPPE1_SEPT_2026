@@ -18,3 +18,5 @@ MLOPS_SEP_2026_OPPE1/
 
 # Jupyter
 .ipynb_checkpoints/
+github-ci-key.json
+models/
