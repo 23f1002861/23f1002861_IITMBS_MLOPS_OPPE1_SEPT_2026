@@ -43,6 +43,7 @@ jobs:
 
       - name: Download champion model
         run: |
+          mkdir -p models
           gcloud storage cp --recursive gs://23f1002861_oppe1/models/champion models/
 
       - name: Evaluate model
