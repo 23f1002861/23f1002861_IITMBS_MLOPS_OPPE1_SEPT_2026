@@ -20,3 +20,4 @@ MLOPS_SEP_2026_OPPE1/
 .ipynb_checkpoints/
 github-ci-key.json
 models/
+feature_store/feature_repo/feature_repo/data/*.db
