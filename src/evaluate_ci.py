@@ -1,6 +1,6 @@
 import json
 import os
-import mlflow.sklearn
+import skops.io as sio
 import pandas as pd
 from sklearn.metrics import precision_score, recall_score, f1_score, confusion_matrix
 
@@ -12,9 +12,9 @@ TARGET = "overheat_10"
 X = df[FEATURES]
 y = df[TARGET]
 
-model = mlflow.sklearn.load_model(
-    "models/champion",
-    skops_trusted_types=["sklearn.tree._tree.Tree"]
+model = sio.load(
+    "models/champion/model.skops",
+    trusted=["sklearn.tree._tree.Tree"]
 )
 
 predictions = model.predict(X)
