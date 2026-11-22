@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Testing
+.pytest_cache/
+
+# MLflow local tracking
+mlflow.db
+mlruns/
+mlflow-artifacts/
+
+# Source dataset repository
+MLOPS_SEP_2026_OPPE1/
+
+# DVC cache
+.dvc/cache/
+
+# Jupyter
+.ipynb_checkpoints/
